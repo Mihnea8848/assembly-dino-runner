@@ -1,0 +1,5 @@
+# Ignore build artifacts
+/Build/main.exe*
+
+# ...but don't ignore pre-compiled build
+!/Build/main.exe
